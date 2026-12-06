@@ -1,7 +1,5 @@
 # 📘 Ejercicios de Java
 
-## Descripción
-
 Este repositorio contiene las prácticas y ejercicios realizados durante la asignatura de programación.
 
 ## 🎯 Objetivos
