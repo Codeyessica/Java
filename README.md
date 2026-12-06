@@ -2,7 +2,7 @@
 
 ## Descripción
 
-Este repositorio contiene las prácticas y ejercicios realizados durante el módulo de [Nombre del módulo].
+Este repositorio contiene las prácticas y ejercicios realizados durante la asignatura de programación.
 
 ## 🎯 Objetivos
 
