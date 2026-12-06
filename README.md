@@ -21,15 +21,9 @@ Este repositorio contiene las prácticas y ejercicios realizados durante el mód
 
 ## 📂 Contenido
 
-- `tema-1/`: ejercicios de variables y tipos de datos.
-- `tema-2/`: ejercicios de estructuras condicionales.
-- `tema-3/`: ejercicios de bucles.
-
-## ▶️ Cómo ejecutar los ejercicios
-
-1. Clonar este repositorio.
-2. Abrir los archivos `.java` en un editor compatible.
-3. Compilar y ejecutar el ejercicio que se quiera probar.
+- `Unidad-1/`: ejercicios de variables y tipos de datos.
+- `Unidad-2/`: ejercicios de estructuras condicionales.
+  
 
 ## 👨‍💻 Autor
 
